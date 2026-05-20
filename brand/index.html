@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>513 AI &mdash; Brand</title>
+  <style>
+    :root {
+      --bg: #f5f6fb;
+      --ink: #0f1226;
+      --muted: #5c6280;
+      --card: #ffffff;
+      --border: #e5e7f2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 48px 32px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    h1 { font-size: 28px; font-weight: 700; margin: 0 0 4px; letter-spacing: -0.5px; }
+    .sub { color: var(--muted); margin-bottom: 36px; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card.dark { background: #0A0C1C; border-color: #1c2040; color: #f2f4fa; }
+    .label { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+    .card.dark .label { color: #8a93b3; }
+    .swatches { display: flex; gap: 10px; flex-wrap: wrap; }
+    .sw {
+      width: 76px; height: 76px; border-radius: 10px;
+      display: flex; align-items: flex-end; justify-content: center;
+      font-size: 10px; color: #fff; font-weight: 600; padding: 6px;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,0.08);
+    }
+    .sw.light { color: #0f1226; }
+    .row { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    img.logo { max-width: 100%; height: auto; }
+    .mini { width: 80px; height: 80px; }
+    footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>513 AI &mdash; Logo Set</h1>
+    <div class="sub">Primary, dark, mark, and monogram. SVG vectors in <code>brand/</code>.</div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="label">Primary &mdash; Light</div>
+        <img class="logo" src="logo.svg" alt="513 AI primary logo" />
+      </div>
+
+      <div class="card dark">
+        <div class="label">Primary &mdash; Dark</div>
+        <img class="logo" src="logo-dark.svg" alt="513 AI dark logo" />
+      </div>
+
+      <div class="card">
+        <div class="label">Mark</div>
+        <div class="row">
+          <img class="mini" src="logo-mark.svg" alt="513 AI mark" />
+          <img src="logo-mark.svg" style="width:140px" alt="513 AI mark large" />
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="label">Monogram</div>
+        <img src="logo-monogram.svg" style="width:180px" alt="513 AI monogram" />
+      </div>
+
+      <div class="card" style="grid-column: 1 / -1;">
+        <div class="label">Palette</div>
+        <div class="swatches">
+          <div class="sw" style="background:#6D5BFF">#6D5BFF</div>
+          <div class="sw" style="background:#3AA8FF">#3AA8FF</div>
+          <div class="sw" style="background:#22E3C6">#22E3C6</div>
+          <div class="sw" style="background:#0F1226">#0F1226</div>
+          <div class="sw light" style="background:#F2F4FA">#F2F4FA</div>
+          <div class="sw" style="background:linear-gradient(135deg,#6D5BFF 0%,#3AA8FF 55%,#22E3C6 100%)">Gradient</div>
+        </div>
+      </div>
+    </div>
+
+    <footer>Open <code>brand/index.html</code> in a browser to preview. Edit the SVGs directly to iterate.</footer>
+  </div>
+</body>
+</html>
